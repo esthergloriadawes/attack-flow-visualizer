@@ -94,4 +94,4 @@ Server runs on `http://localhost:3000` by default. Set `PORT` to override.
 - `shared/` Shared types/utilities (if any)
 
 ## License
-MIT
+Esther Gloria Dawes
